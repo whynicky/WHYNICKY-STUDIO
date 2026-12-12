@@ -36,7 +36,20 @@ Product card images are prepared when cards approach the viewport. If a back-vie
 
 Requirements: Node.js 20 or later.
 
-Run the development server with npm run dev.
+Run the development server, which builds the site and serves `dist/`:
+
+```sh
+npm run dev
+```
 
 Build for GitHub Pages with:
+
+```sh
 SITE_BASE_PATH=/WHYNICKY-STUDIO SITE_ORIGIN=https://whynicky.github.io npm run build
+```
+
+`SITE_BASE_PATH` is the path the site is served from, and `SITE_ORIGIN` is the public origin used for absolute URLs. Both are optional for local development.
+
+## Deployment
+
+The [Pages workflow](../.github/workflows/pages.yml) runs on every push to `main`, and can also be started by hand. It builds the site with the base path and origin supplied by GitHub Pages, uploads `dist/` and deploys it.
