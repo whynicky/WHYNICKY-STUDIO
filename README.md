@@ -58,3 +58,18 @@ SITE_BASE_PATH=/WHYNICKY-STUDIO SITE_ORIGIN=https://whynicky.github.io npm run b
 ```
 
 The static build goes to `dist/`. The [Pages workflow](.github/workflows/pages.yml) publishes it when `main` is updated. The bag is a browser demo with illustrative prices and measurements.
+
+
+## Project layout
+
+| Path | Purpose |
+| --- | --- |
+| `build.mjs` | Generates the static pages into `dist/` |
+| `serve.mjs` | Serves `dist/` for local development |
+| `editorials.mjs` | Editorial and Lookbook page content |
+| `src/collection.js`, `src/new-pieces.js` | Product data, categories and sizes |
+| `src/store.js` | Bag, search, filters, galleries and dialogs |
+| `src/style.css` | Storefront styles |
+| `src/assets/` | Photography, icons and brand marks |
+
+For how the storefront state and catalog data fit together, read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
